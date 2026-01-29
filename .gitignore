@@ -1,0 +1,12 @@
+# Virtual environment
+.venv/
+
+# Pytest cache
+.pytest_cache/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs (opcional, ver nota abajo)
+evidence.log
